@@ -1,0 +1,26 @@
+.app-wrapper {
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  padding: 0 0 2rem;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 560px;
+  padding: 0 1rem;
+}
+
+.app-main {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .app-container { padding: 0 0.75rem; }
+}

@@ -1,0 +1,81 @@
+.container { display: flex; flex-direction: column; gap: 1rem; }
+.sectionTitle { font-size: 18px; font-weight: 800; color: var(--text); }
+
+.empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+.emptyIcon { font-size: 52px; margin-bottom: 0.75rem; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.dayCard {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.dayHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.dayLabel { font-size: 16px; font-weight: 800; color: var(--text); }
+.dayFraction { font-size: 14px; color: var(--text-muted); font-weight: 700; }
+
+.barBg {
+  height: 10px;
+  background: var(--primary-light);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.barFill { height: 100%; border-radius: 5px; transition: width 0.5s ease; }
+.full { background: var(--primary); }
+.mid { background: var(--accent); }
+.low { background: var(--danger); }
+
+.dayPct {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.badgeMiss {
+  background: var(--danger-light);
+  color: var(--danger-dark);
+}
+
+.tip {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: var(--accent-light);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(239,159,39,0.2);
+  padding: 1rem 1.25rem;
+  font-size: 15px;
+  color: var(--accent-dark);
+  line-height: 1.6;
+}
+
+.tipIcon { font-size: 22px; flex-shrink: 0; }
